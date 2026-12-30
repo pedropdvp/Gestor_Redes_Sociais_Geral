@@ -1,0 +1,1 @@
+# Gestor_Redes_Sociais_Geral
